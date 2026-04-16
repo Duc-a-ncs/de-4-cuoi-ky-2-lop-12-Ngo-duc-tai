@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đề Số 4 - Kiểm Tra Cuối Kì 2 - Môn Toán 12</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            startup: {
+                pageReady: () => {
+                    return MathJax.startup.defaultPageReady();
+                }
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        body { font-family: 'Times New Roman', Times, serif; font-size: 1.125rem; }
+        .solution-box { display: none; margin-top: 10px; padding: 15px; background-color: #f0fdf4; border-left: 4px solid #22c55e; border-radius: 4px; }
+        .show-solution { display: block; }
+        input[type="number"]::-webkit-inner-spin-button, 
+        input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-900 py-8 px-4 sm:px-8">
+    <div class="max-w-5xl mx-auto bg-white p-6 sm:p-10 shadow-lg rounded-lg">
+        
+        <!-- HEADER -->
+        <div class="text-center font-bold mb-8">
+            <div class="flex justify-between items-start">
+                <div class="text-center w-1/2">
+                    <p class="uppercase">ĐỀ SỐ 4</p>
+                    <p class="font-normal italic">(Đề gồm 5 trang)</p>
+                </div>
+                <div class="text-center w-1/2">
+                    <p class="uppercase">Môn: TOÁN 12</p>
+                    <p class="font-normal italic border-b border-black inline-block pb-1">Thời gian làm bài: 90 phút, không kể thời gian phát đề</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="quiz-container">
+            <!-- PHẦN I -->
+            <div class="mb-8">
+                <h2 class="font-bold text-lg mb-4 uppercase">PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.</h2>
+                
+                <!-- Câu 1 -->
+                <div class="mb-6 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p1_1">
+                    <p><strong>Câu 1.</strong> Trong không gian $Oxyz$, cho mặt cầu $(S): x^2 + y^2 + z^2 - 4x + 2y - 2z - 3 = 0$. Tìm tọa độ tâm $I$ và bán kính $R$ của $(S)$.</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2">
+                        <label><input type="radio" name="p1_q1" value="A"> <strong>A.</strong> $I(2; -1; 1)$ và $R = 3$.</label>
+                        <label><input type="radio" name="p1_q1" value="B"> <strong>B.</strong> $I(-2; 1; -1)$ và $R = 3$.</label>
+                        <label><input type="radio" name="p1_q1" value="C"> <strong>C.</strong> $I(2; -1; 1)$ và $R = 9$.</label>
+                        <label><input type="radio" name="p1_q1" value="D"> <strong>D.</strong> $I(-2; 1; -1)$ và $R = 9$.</label>
+                    </div>
+                    <div class="solution-box" id="sol_p1_1">
+                        <strong>Lời giải chi tiết:</strong> Mặt cầu $(S)$ có phương trình $x^2 + y^2 + z^2 - 2ax - 2by - 2cz + d = 0$. Ta có $a=2, b=-1, c=1$ nên tâm $I(2; -1; 1)$.<br>Bán kính $R = \sqrt{a^2+b^2+c^2-d} = \sqrt{2^2+(-1)^2+1^2-(-3)} = \sqrt{4+1+1+3} = \sqrt{9} = 3$.<br><strong>Đáp án đúng: A</strong>
+                    </div>
+                </div>
+
+                <!-- Câu 2 -->
+                <div class="mb-6 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p1_2">
+                    <p><strong>Câu 2.</strong> Mệnh đề nào <strong>sai</strong> trong các mệnh đề sau?</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2">
+                        <label><input type="radio" name="p1_q2" value="A"> <strong>A.</strong> $\int \frac{1}{\sin^2 x}\text{d}x = -\cot x + C$.</label>
+                        <label><input type="radio" name="p1_q2" value="B"> <strong>B.</strong> $\int \cos x\text{d}x = \sin x + C$.</label>
+                        <label><input type="radio" name="p1_q2" value="C"> <strong>C.</strong> $\int \frac{1}{\cos^2 x}\text{d}x = \tan x + C$.</label>
+                        <label><input type="radio" name="p1_q2" value="D"> <strong>D.</strong> $\int \sin x\text{d}x = \cos x + C$.</label>
+                    </div>
+                    <div class="solution-box" id="sol_p1_2">
+                        <strong>Lời giải chi tiết:</strong> Ta có công thức chuẩn: $\int \sin x\text{d}x = -\cos x + C$. Do đó mệnh đề D là sai.<br><strong>Đáp án đúng: D</strong>
+                    </div>
+                </div>
+
+                <!-- Câu 3 -->
+                <div class="mb-6 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p1_3">
+                    <p><strong>Câu 3.</strong> Cho $f(x)$ là hàm số liên tục trên đoạn $[1;2]$. Biết $F(x)$ là nguyên hàm của $f(x)$ trên đoạn $[1;2]$ thỏa mãn $F(1) = -2$ và $F(2) = 3$. Khi đó $\int_1^2 f(x)\text{d}x$ bằng</p>
+                    <div class="grid grid-cols-4 gap-4 mt-2">
+                        <label><input type="radio" name="p1_q3" value="A"> <strong>A.</strong> $-5$.</label>
+                        <label><input type="radio" name="p1_q3" value="B"> <strong>B.</strong> $1$.</label>
+                        <label><input type="radio" name="p1_q3" value="C"> <strong>C.</strong> $-1$.</label>
+                        <label><input type="radio" name="p1_q3" value="D"> <strong>D.</strong> $5$.</label>
+                    </div>
+                    <div class="solution-box" id="sol_p1_3">
+                        <strong>Lời giải chi tiết:</strong> Áp dụng công thức Newton - Leibniz: $\int_1^2 f(x)\text{d}x = F(2) - F(1) = 3 - (-2) = 5$.<br><strong>Đáp án đúng: D</strong>
+                    </div>
+                </div>
+
+                <!-- Câu 4 -->
+                <div class="mb-6 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p1_4">
+                    <p><strong>Câu 4.</strong> Trong không gian với hệ trục tọa độ $Oxyz$, cho các điểm $A(1;1;2), B(2;-2;1), C(-2;0;1)$. Phương trình mặt phẳng đi qua $A$ và vuông góc với $BC$ là</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                        <label><input type="radio" name="p1_q4" value="A"> <strong>A.</strong> $y + 2z - 5 = 0$.</label>
+                        <label><input type="radio" name="p1_q4" value="B"> <strong>B.</strong> $-y + 2z - 3 = 0$.</label>
+                        <label><input type="radio" name="p1_q4" value="C"> <strong>C.</strong> $2x - y + 1 = 0$.</label>
+                        <label><input type="radio" name="p1_q4" value="D"> <strong>D.</strong> $2x - y - 1 = 0$.</label>
+                    </div>
+                    <div class="solution-box" id="sol_p1_4">
+                        <strong>Lời giải chi tiết:</strong> Vectơ $\vec{BC} = (-4; 2; 0) = -2(2; -1; 0)$. Chọn vectơ pháp tuyến của mặt phẳng là $\vec{n} = (2; -1; 0)$.<br>Phương trình mặt phẳng đi qua $A(1;1;2)$: $2(x-1) - 1(y-1) + 0(z-2) = 0 \Leftrightarrow 2x - 2 - y + 1 = 0 \Leftrightarrow 2x - y - 1 = 0$.<br><strong>Đáp án đúng: D</strong>
+                    </div>
+                </div>
+
+                <!-- Câu 5 -->
+                <div class="mb-6 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p1_5">
+                    <p><strong>Câu 5.</strong> Trong không gian $Oxyz$, góc giữa hai mặt phẳng $(P_1): x + y - z - 11 = 0$ và $(P_2): 2x + 2y - 2z + 7 = 0$ bằng</p>
+                    <div class="grid grid-cols-4 gap-4 mt-2">
+                        <label><input type="radio" name="p1_q5" value="A"> <strong>A.</strong> $45^\circ$.</label>
+                        <label><input type="radio" name="p1_q5" value="B"> <strong>B.</strong> $90^\circ$.</label>
+                        <label><input type="radio" name="p1_q5" value="C"> <strong>C.</strong> $180^\circ$.</label>
+                        <label><input type="radio" name="p1_q5" value="D"> <strong>D.</strong> $0^\circ$.</label>
+                    </div>
+                    <div class="solution-box" id="sol_p1_5">
+                        <strong>Lời giải chi tiết:</strong> Hai mặt phẳng có vectơ pháp tuyến tương ứng là $\vec{n_1} = (1; 1; -1)$ và $\vec{n_2} = (2; 2; -2)$. Dễ thấy $\vec{n_2} = 2\vec{n_1}$ nên hai mặt phẳng song song với nhau. Do đó góc giữa chúng bằng $0^\circ$.<br><strong>Đáp án đúng: D</strong>
+                    </div>
+                </div>
+
+                <!-- Câu 6 -->
+                <div class="mb-6 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p1_6">
+                    <p><strong>Câu 6.</strong> Họ nguyên hàm của hàm số $f(x) = \frac{1}{2x+3}$ là</p>
+                    <div class="grid grid-cols-2 gap-4 mt-2">
+                        <label><input type="radio" name="p1_q6" value="A"> <strong>A.</strong> $\frac{1}{2}\ln|2x+3| + C$.</label>
+                        <label><input type="radio" name="p1_q6" value="B"> <strong>B.</strong> $2\ln|2x+3| + C$.</label>
+                        <label><input type="radio" name="p1_q6" value="C"> <strong>C.</strong> $\frac{1}{3}\ln|2x+3| + C$.</label>
+                        <label><input type="radio" name="p1_q6" value="D"> <strong>D.</strong> $3\ln|2x+3| + C$.</label>
+                    </div>
+                    <div class="solution-box" id="sol_p1_6">
+                        <strong>Lời giải chi tiết:</strong> Áp dụng công thức $\int \frac{1}{ax+b}\text{d}x = \frac{1}{a}\ln|ax+b| + C$. Ta có $\int \frac{1}{2x+3}\text{d}x = \frac{1}{2}\ln|2x+3| + C$.<br><strong>Đáp án đúng: A</strong>
+                    </div>
+                </div>
+
+                <!-- Câu 7 -->
+                <div class="mb-6 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p1_7">
+                    <p><strong>Câu 7.</strong> Trong không gian $Oxyz$, mặt phẳng $(P): x - 2y + 3z - 4 = 0$ có một véc tơ pháp tuyến có tọa độ là</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                        <label><input type="radio" name="p1_q7" value="A"> <strong>A.</strong> $(1; -2; 3)$.</label>
+                        <label><input type="radio" name="p1_q7" value="B"> <strong>B.</strong> $(-1; -2; 3)$.</label>
+                        <label><input type="radio" name="p1_q7" value="C"> <strong>C.</strong> $(1; 2; 3)$.</label>
+                        <label><input type="radio" name="p1_q7" value="D"> <strong>D.</strong> $(-2; 3; -4)$.</label>
+                    </div>
+                    <div class="solution-box" id="sol_p1_7">
+                        <strong>Lời giải chi tiết:</strong> Phương trình mặt phẳng $Ax + By + Cz + D = 0$ có vectơ pháp tuyến là $(A; B; C)$. Do đó $(P)$ có VTPT là $(1; -2; 3)$.<br><strong>Đáp án đúng: A</strong>
+                    </div>
+                </div>
+
+                <!-- Câu 8 -->
+                <div class="mb-6 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p1_8">
+                    <p><strong>Câu 8.</strong> Cho $\int_{0}^{1} f(x)\text{d}x = 1$ và $\int_{0}^{2} f(x)\text{d}x = -4$. Tích phân $\int_{1}^{2} f(x)\text{d}x$ bằng</p>
+                    <div class="grid grid-cols-4 gap-4 mt-2">
+                        <label><input type="radio" name="p1_q8" value="A"> <strong>A.</strong> $5$.</label>
+                        <label><input type="radio" name="p1_q8" value="B"> <strong>B.</strong> $-3$.</label>
+                        <label><input type="radio" name="p1_q8" value="C"> <strong>C.</strong> $-5$.</label>
+                        <label><input type="radio" name="p1_q8" value="D"> <strong>D.</strong> $3$.</label>
+                    </div>
+                    <div class="solution-box" id="sol_p1_8">
+                        <strong>Lời giải chi tiết:</strong> Theo tính chất cộng các đoạn của tích phân: $\int_0^2 f(x)\text{d}x = \int_0^1 f(x)\text{d}x + \int_1^2 f(x)\text{d}x$.<br>Suy ra $\int_1^2 f(x)\text{d}x = -4 - 1 = -5$.<br><strong>Đáp án đúng: C</strong>
+                    </div>
+                </div>
+
+                <!-- Câu 9 -->
+                <div class="mb-6 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p1_9">
+                    <p><strong>Câu 9.</strong> Trong không gian $Oxyz$, cho hai điểm $M(1;0;1)$ và $N(2;1;0)$. Đường thẳng $MN$ có phương trình tham số là</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                        <label><input type="radio" name="p1_q9" value="A"> <strong>A.</strong> $\begin{cases} x = 1 + 2t \\ y = 2t \\ z = 1 + t \end{cases}$</label>
+                        <label><input type="radio" name="p1_q9" value="B"> <strong>B.</strong> $\begin{cases} x = 1 + t \\ y = t \\ z = 1 + t \end{cases}$</label>
+                        <label><input type="radio" name="p1_q9" value="C"> <strong>C.</strong> $\begin{cases} x = 1 - t \\ y = t \\ z = 1 + t \end{cases}$</label>
+                        <label><input type="radio" name="p1_q9" value="D"> <strong>D.</strong> $\begin{cases} x = 1 + t \\ y = t \\ z = 1 - t \end{cases}$</label>
+                    </div>
+                    <div class="solution-box" id="sol_p1_9">
+                        <strong>Lời giải chi tiết:</strong> Vectơ chỉ phương $\vec{MN} = (2-1; 1-0; 0-1) = (1; 1; -1)$. Đường thẳng đi qua $M(1;0;1)$ có phương trình: $\begin{cases} x = 1+t \\ y = t \\ z = 1-t \end{cases}$.<br><strong>Đáp án đúng: D</strong>
+                    </div>
+                </div>
+
+                <!-- Câu 10 -->
+                <div class="mb-6 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p1_10">
+                    <p><strong>Câu 10.</strong> Trong không gian với hệ tọa độ $Oxyz$, cho hai điểm $A(1; -2; 3), B(3; 4; 5)$. Phương trình mặt cầu đường kính $AB$ là</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-2">
+                        <label><input type="radio" name="p1_q10" value="A"> <strong>A.</strong> $(x - 1)^2 + (y + 2)^2 + (z - 3)^2 = 11.$</label>
+                        <label><input type="radio" name="p1_q10" value="B"> <strong>B.</strong> $(x - 2)^2 + (y - 1)^2 + (z - 4)^2 = \sqrt{11}.$</label>
+                        <label><input type="radio" name="p1_q10" value="C"> <strong>C.</strong> $(x - 2)^2 + (y - 1)^2 + (z - 4)^2 = 11.$</label>
+                        <label><input type="radio" name="p1_q10" value="D"> <strong>D.</strong> $(x + 2)^2 + (y + 1)^2 + (z + 4)^2 = 11.$</label>
+                    </div>
+                    <div class="solution-box" id="sol_p1_10">
+                        <strong>Lời giải chi tiết:</strong> Tâm $I$ của mặt cầu là trung điểm của đoạn thẳng $AB \Rightarrow I(\frac{1+3}{2}; \frac{-2+4}{2}; \frac{3+5}{2}) = (2; 1; 4)$.<br>Bán kính $R = \frac{AB}{2} = \frac{\sqrt{(3-1)^2+(4+2)^2+(5-3)^2}}{2} = \frac{\sqrt{4+36+4}}{2} = \frac{\sqrt{44}}{2} = \sqrt{11}$. Do đó $R^2 = 11$.<br>Phương trình mặt cầu: $(x-2)^2+(y-1)^2+(z-4)^2=11$.<br><strong>Đáp án đúng: C</strong>
+                    </div>
+                </div>
+
+                <!-- Câu 11 -->
+                <div class="mb-6 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p1_11">
+                    <p><strong>Câu 11.</strong> Trong không gian với hệ tọa độ $Oxyz$, cho điểm $A(1; 2; 3)$ và đường thẳng $d: \frac{x-3}{2} = \frac{y-1}{1} = \frac{z+7}{-2}$. Đường thẳng đi qua $A$ và song song với đường thẳng $d$ có phương trình là</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                        <label><input type="radio" name="p1_q11" value="A"> <strong>A.</strong> $\frac{x-1}{2} = \frac{y-2}{1} = \frac{z-3}{-2}.$</label>
+                        <label><input type="radio" name="p1_q11" value="B"> <strong>B.</strong> $\frac{x-1}{2} = \frac{y-2}{1} = \frac{z-3}{2}.$</label>
+                        <label><input type="radio" name="p1_q11" value="C"> <strong>C.</strong> $\frac{x-1}{2} = \frac{y-3}{1} = \frac{z-2}{-2}.$</label>
+                        <label><input type="radio" name="p1_q11" value="D"> <strong>D.</strong> $\frac{x-2}{2} = \frac{y-1}{1} = \frac{z-3}{-2}.$</label>
+                    </div>
+                    <div class="solution-box" id="sol_p1_11">
+                        <strong>Lời giải chi tiết:</strong> Đường thẳng $d$ có vectơ chỉ phương $\vec{u} = (2; 1; -2)$. Đường thẳng song song với $d$ cũng nhận $\vec{u}$ làm vectơ chỉ phương.<br>Phương trình đường thẳng qua $A(1;2;3)$ là: $\frac{x-1}{2} = \frac{y-2}{1} = \frac{z-3}{-2}$.<br><strong>Đáp án đúng: A</strong>
+                    </div>
+                </div>
+
+                <!-- Câu 12 -->
+                <div class="mb-6 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p1_12">
+                    <p><strong>Câu 12.</strong> Trong không gian với hệ trục tọa độ $Oxyz$, cho đường thẳng $\Delta: \begin{cases} x = 3 - t \\ y = -5 + 2t \\ z = -2t \end{cases}$. Điểm nào sau đây thuộc $\Delta$?</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-2">
+                        <label><input type="radio" name="p1_q12" value="A"> <strong>A.</strong> $Q(-1; 2; -2).$</label>
+                        <label><input type="radio" name="p1_q12" value="B"> <strong>B.</strong> $P(-3; 5; 0).$</label>
+                        <label><input type="radio" name="p1_q12" value="C"> <strong>C.</strong> $M(3; -5; 0).$</label>
+                        <label><input type="radio" name="p1_q12" value="D"> <strong>D.</strong> $N(3; -5; -2).$</label>
+                    </div>
+                    <div class="solution-box" id="sol_p1_12">
+                        <strong>Lời giải chi tiết:</strong> Lần lượt thay tọa độ các điểm vào phương trình tham số của $\Delta$. Với điểm $M(3; -5; 0)$, ta có: $3 = 3-t \Rightarrow t=0$; thay $t=0$ vào y, z được $y=-5, z=0$ (Thỏa mãn). Các điểm khác đều cho hệ vô nghiệm.<br><strong>Đáp án đúng: C</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PHẦN II -->
+            <div class="mb-8">
+                <h2 class="font-bold text-lg mb-4 uppercase">PHẦN II. Câu trắc nghiệm đúng sai. Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.</h2>
+                
+                <!-- Câu 1 -->
+                <div class="mb-6 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p2_1">
+                    <p><strong>Câu 1.</strong> Một công ty đấu thầu hai dự án. Xác suất thắng thầu cả hai dự án là 0,3. Xác suất thắng thầu của dự án 1 là 0,4 và dự án 2 là 0,5. Gọi $A, B$ lần lượt là biến cố thắng thầu dự án 1 và dự án 2.</p>
+                    <table class="w-full mt-2 text-left border-collapse">
+                        <tbody>
+                            <tr class="border-b">
+                                <td class="py-2"><strong>a)</strong> $A, B$ là hai biến cố độc lập.</td>
+                                <td class="w-32 text-center">
+                                    <label class="mr-2"><input type="radio" name="p2_q1_a" value="Đ"> Đúng</label>
+                                    <label><input type="radio" name="p2_q1_a" value="S"> Sai</label>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-2"><strong>b)</strong> Xác suất để công ty thắng thầu ít nhất một dự án là 0,6.</td>
+                                <td class="w-32 text-center">
+                                    <label class="mr-2"><input type="radio" name="p2_q1_b" value="Đ"> Đúng</label>
+                                    <label><input type="radio" name="p2_q1_b" value="S"> Sai</label>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-2"><strong>c)</strong> Nếu công ty thắng thầu dự án 1, thì xác suất công ty thắng thầu dự án 2 là 0,75.</td>
+                                <td class="w-32 text-center">
+                                    <label class="mr-2"><input type="radio" name="p2_q1_c" value="Đ"> Đúng</label>
+                                    <label><input type="radio" name="p2_q1_c" value="S"> Sai</label>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="py-2"><strong>d)</strong> Xác suất thắng thầu đúng 1 dự án là 0,2.</td>
+                                <td class="w-32 text-center">
+                                    <label class="mr-2"><input type="radio" name="p2_q1_d" value="Đ"> Đúng</label>
+                                    <label><input type="radio" name="p2_q1_d" value="S"> Sai</label>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="solution-box" id="sol_p2_1">
+                        <strong>Lời giải chi tiết:</strong><br>
+                        Giả thiết: $P(A) = 0,4; P(B) = 0,5; P(A \cap B) = 0,3$.<br>
+                        a) Xét $P(A) \cdot P(B) = 0,4 \cdot 0,5 = 0,2 \neq P(A \cap B)$. Hai biến cố không độc lập $\Rightarrow$ <strong>Sai</strong>.<br>
+                        b) $P(A \cup B) = P(A) + P(B) - P(A \cap B) = 0,4 + 0,5 - 0,3 = 0,6$. $\Rightarrow$ <strong>Đúng</strong>.<br>
+                        c) Tính $P(B|A) = \frac{P(A \cap B)}{P(A)} = \frac{0,3}{0,4} = 0,75$. $\Rightarrow$ <strong>Đúng</strong>.<br>
+                        d) Xác suất thắng đúng 1 dự án: $P = P(A) + P(B) - 2P(A \cap B) = 0,4 + 0,5 - 2(0,3) = 0,3$. Khác 0,2 $\Rightarrow$ <strong>Sai</strong>.
+                    </div>
+                </div>
+
+                <!-- Câu 2 -->
+                <div class="mb-6 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p2_2">
+                    <p><strong>Câu 2.</strong> Cho hàm số $f(x) = 2x + m$ và $G(x) = x^3 + mx^2 + 3x + m$ với $m \in \mathbb{R}$. Gọi $F(x)$ làm một nguyên hàm của $f(x)$ sao cho $F(0) = 1$.</p>
+                    <table class="w-full mt-2 text-left border-collapse">
+                        <tbody>
+                            <tr class="border-b">
+                                <td class="py-2"><strong>a)</strong> Khi $m = 3$ thì $\int f(x)\text{d}x = x^2 - 3x + C$.</td>
+                                <td class="w-32 text-center">
+                                    <label class="mr-2"><input type="radio" name="p2_q2_a" value="Đ"> Đúng</label>
+                                    <label><input type="radio" name="p2_q2_a" value="S"> Sai</label>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-2"><strong>b)</strong> Khi $m = 2$ thì $G(x)$ là một nguyên hàm của $f(x)$.</td>
+                                <td class="w-32 text-center">
+                                    <label class="mr-2"><input type="radio" name="p2_q2_b" value="Đ"> Đúng</label>
+                                    <label><input type="radio" name="p2_q2_b" value="S"> Sai</label>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-2"><strong>c)</strong> Khi $m = -1$ thì $\int (G(x) - f(x))\text{d}x = \frac{1}{4}x^4 - \frac{1}{3}x^3 + \frac{1}{2}x^2 + C$.</td>
+                                <td class="w-32 text-center">
+                                    <label class="mr-2"><input type="radio" name="p2_q2_c" value="Đ"> Đúng</label>
+                                    <label><input type="radio" name="p2_q2_c" value="S"> Sai</label>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="py-2"><strong>d)</strong> Có 2 giá trị nguyên dương của $m$ để $F(x) \geq 0, \forall x \in \mathbb{R}$.</td>
+                                <td class="w-32 text-center">
+                                    <label class="mr-2"><input type="radio" name="p2_q2_d" value="Đ"> Đúng</label>
+                                    <label><input type="radio" name="p2_q2_d" value="S"> Sai</label>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="solution-box" id="sol_p2_2">
+                        <strong>Lời giải chi tiết:</strong><br>
+                        a) Khi $m = 3, f(x) = 2x+3 \Rightarrow \int f(x)\text{d}x = x^2+3x+C$. Mệnh đề ghi $x^2-3x+C$ $\Rightarrow$ <strong>Sai</strong>.<br>
+                        b) Khi $m = 2, G(x) = x^3+2x^2+3x+2 \Rightarrow G'(x) = 3x^2+4x+3 \neq f(x)$. $\Rightarrow$ <strong>Sai</strong>.<br>
+                        c) Khi $m = -1, G(x)-f(x) = (x^3-x^2+3x-1) - (2x-1) = x^3-x^2+x$. $\int (x^3-x^2+x)\text{d}x = \frac{1}{4}x^4 - \frac{1}{3}x^3 + \frac{1}{2}x^2 + C$. $\Rightarrow$ <strong>Đúng</strong>.<br>
+                        d) $F(x) = x^2+mx+C$. $F(0)=1 \Rightarrow C=1 \Rightarrow F(x)=x^2+mx+1$. $F(x) \geq 0 \forall x \Leftrightarrow \Delta = m^2-4 \leq 0 \Leftrightarrow m \in [-2; 2]$. Có 2 giá trị $m$ nguyên dương là $\{1; 2\}$. $\Rightarrow$ <strong>Đúng</strong>.
+                    </div>
+                </div>
+
+                <!-- Câu 3 -->
+                <div class="mb-6 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p2_3">
+                    <p><strong>Câu 3.</strong> Trong không gian $Oxyz$, cho ba điểm $A(1;2;-2); B(2;1;2); C(3;-2;1)$.</p>
+                    <table class="w-full mt-2 text-left border-collapse">
+                        <tbody>
+                            <tr class="border-b">
+                                <td class="py-2"><strong>a)</strong> Phương trình mặt phẳng $(P)$ đi qua ba điểm $A, B, C$ có một vectơ pháp tuyến là $\vec{n} = [\vec{AB}, \vec{AC}]$.</td>
+                                <td class="w-32 text-center">
+                                    <label class="mr-2"><input type="radio" name="p2_q3_a" value="Đ"> Đúng</label>
+                                    <label><input type="radio" name="p2_q3_a" value="S"> Sai</label>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-2"><strong>b)</strong> Phương trình mặt phẳng $(P)$ là $13x + 5y - 2z + 27 = 0$.</td>
+                                <td class="w-32 text-center">
+                                    <label class="mr-2"><input type="radio" name="p2_q3_b" value="Đ"> Đúng</label>
+                                    <label><input type="radio" name="p2_q3_b" value="S"> Sai</label>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-2"><strong>c)</strong> Phương trình mặt phẳng đi qua điểm $A(1;2;-2)$ và nhận $\vec{BC}$ làm vectơ pháp tuyến có dạng $1(x+1)x - 3(y+2) - 1(z-2) = 0$.</td>
+                                <td class="w-32 text-center">
+                                    <label class="mr-2"><input type="radio" name="p2_q3_c" value="Đ"> Đúng</label>
+                                    <label><input type="radio" name="p2_q3_c" value="S"> Sai</label>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="py-2"><strong>d)</strong> Phương trình mặt phẳng đi qua ba điểm $E, F, K$ lần lượt là hình chiếu vuông góc của $A$ lên trục $Ox, Oy, Oz$ có phương trình $\frac{x}{1} + \frac{y}{2} - \frac{z}{2} = 1$.</td>
+                                <td class="w-32 text-center">
+                                    <label class="mr-2"><input type="radio" name="p2_q3_d" value="Đ"> Đúng</label>
+                                    <label><input type="radio" name="p2_q3_d" value="S"> Sai</label>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="solution-box" id="sol_p2_3">
+                        <strong>Lời giải chi tiết:</strong><br>
+                        a) Đúng theo định nghĩa. $\Rightarrow$ <strong>Đúng</strong>.<br>
+                        b) $\vec{AB} = (1; -1; 4), \vec{AC} = (2; -4; 3) \Rightarrow \vec{n} = [\vec{AB}, \vec{AC}] = (13; 5; -2)$. Phương trình $(P)$ qua $A(1;2;-2)$: $13(x-1)+5(y-2)-2(z+2)=0 \Leftrightarrow 13x+5y-2z-27=0$. Mệnh đề ghi $+27=0$ $\Rightarrow$ <strong>Sai</strong>.<br>
+                        c) VTPT $\vec{BC} = (1; -3; -1)$. PT mặt phẳng qua $A(1;2;-2)$ là $1(x-1)-3(y-2)-1(z+2)=0$. Mệnh đề ghi sai dấu điểm đi qua (ghi $x+1, y+2, z-2$) và có thể sai dạng (ghi thêm chữ $x$) $\Rightarrow$ <strong>Sai</strong>.<br>
+                        d) Hình chiếu của $A(1;2;-2)$ lên $Ox, Oy, Oz$ là $E(1;0;0), F(0;2;0), K(0;0;-2)$. Áp dụng phương trình đoạn chắn: $\frac{x}{1} + \frac{y}{2} + \frac{z}{-2} = 1 \Leftrightarrow \frac{x}{1} + \frac{y}{2} - \frac{z}{2} = 1$. $\Rightarrow$ <strong>Đúng</strong>.
+                    </div>
+                </div>
+
+                <!-- Câu 4 -->
+                <div class="mb-6 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p2_4">
+                    <p><strong>Câu 4.</strong> Trong không gian với hệ toạ độ $Oxyz$, cho hình hộp $ABCD.A'B'C'D'$ có $A(0;0;0), B(3;0;0), D(0;3;0), D'(0;3;-3)$.</p>
+                    <table class="w-full mt-2 text-left border-collapse">
+                        <tbody>
+                            <tr class="border-b">
+                                <td class="py-2"><strong>a)</strong> Tọa độ điểm $C(3;-3;0)$.</td>
+                                <td class="w-32 text-center">
+                                    <label class="mr-2"><input type="radio" name="p2_q4_a" value="Đ"> Đúng</label>
+                                    <label><input type="radio" name="p2_q4_a" value="S"> Sai</label>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-2"><strong>b)</strong> Phương trình đường thẳng $A'C$ có dạng là: $\begin{cases} x = t \\ y = t \\ z = -3 + t \end{cases}$.</td>
+                                <td class="w-32 text-center">
+                                    <label class="mr-2"><input type="radio" name="p2_q4_b" value="Đ"> Đúng</label>
+                                    <label><input type="radio" name="p2_q4_b" value="S"> Sai</label>
+                                </td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-2"><strong>c)</strong> $\cos(A'C; (A'BD)) = \frac{2\sqrt{2}}{3}$.</td>
+                                <td class="w-32 text-center">
+                                    <label class="mr-2"><input type="radio" name="p2_q4_c" value="Đ"> Đúng</label>
+                                    <label><input type="radio" name="p2_q4_c" value="S"> Sai</label>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="py-2"><strong>d)</strong> $\cos((C'BD); (A'BD)) = \frac{1}{\sqrt{3}}$.</td>
+                                <td class="w-32 text-center">
+                                    <label class="mr-2"><input type="radio" name="p2_q4_d" value="Đ"> Đúng</label>
+                                    <label><input type="radio" name="p2_q4_d" value="S"> Sai</label>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="solution-box" id="sol_p2_4">
+                        <strong>Lời giải chi tiết:</strong><br>
+                        a) Đáy $ABCD$ là hình bình hành nên $\vec{AB} = \vec{DC} \Rightarrow C(3; 3; 0)$. Đề cho $C(3;-3;0)$ $\Rightarrow$ <strong>Sai</strong>.<br>
+                        b) Có $\vec{AA'} = \vec{DD'} = (0;0;-3) \Rightarrow A'(0;0;-3)$. $\vec{A'C} = (3; 3; 3) = 3(1;1;1)$. Đường thẳng đi qua $A'$ có PT $x=t, y=t, z=-3+t$. $\Rightarrow$ <strong>Đúng</strong>.<br>
+                        c) Mp $(A'BD)$ qua $A'(0;0;-3), B(3;0;0), D(0;3;0)$ có VTPT $\vec{n}_1 = (1; 1; -1)$. $A'C$ có VTCP $\vec{u}=(1;1;1)$. $\sin \alpha = \frac{|\vec{n}_1 \cdot \vec{u}|}{|\vec{n}_1||\vec{u}|} = \frac{1}{3} \Rightarrow \cos \alpha = \frac{2\sqrt{2}}{3}$. $\Rightarrow$ <strong>Đúng</strong>.<br>
+                        d) Mp $(C'BD)$ qua $C'(3;3;-3), B, D$ có VTPT $\vec{n}_2 = (9; 9; 9) \sim (1;1;1)$. $\cos \phi = \frac{|\vec{n}_1 \cdot \vec{n}_2|}{|\vec{n}_1||\vec{n}_2|} = \frac{1}{3} \neq \frac{1}{\sqrt{3}}$. $\Rightarrow$ <strong>Sai</strong>.
+                    </div>
+                </div>
+            </div>
+
+            <!-- PHẦN III -->
+            <div class="mb-8">
+                <h2 class="font-bold text-lg mb-4 uppercase">PHẦN III. Câu trắc nghiệm trả lời ngắn. Thí sinh trả lời từ câu 1 đến câu 6.</h2>
+                
+                <!-- Câu 1 -->
+                <div class="mb-4 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p3_1">
+                    <p><strong>Câu 1.</strong> Trong không gian với hệ trục tọa độ $Oxyz$, cho hai điểm $A(-2;-1;2)$ và $B(5;-1;1)$. Đường thẳng $d'$ là hình chiếu của đường thẳng $AB$ lên mặt phẳng $(P): x + 2y + z + 2 = 0$ có một véc-tơ chỉ phương $\vec{u} = (a;b;2)$. Tính $S = a+b$.</p>
+                    <div class="mt-2 flex items-center justify-end">
+                        <span class="mr-2 font-bold">KQ:</span>
+                        <input type="text" id="p3_q1" class="border border-black w-24 p-1 text-center font-bold outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div class="solution-box" id="sol_p3_1">
+                        <strong>Lời giải chi tiết:</strong> Ta có $\vec{AB} = (7; 0; -1)$, $(P)$ có VTPT $\vec{n} = (1; 2; 1)$.<br>VTCP của $d'$ là hình chiếu của $\vec{AB}$ lên $(P)$ được tính bằng $\vec{u}_{d'} = [\vec{n}, [\vec{AB}, \vec{n}]]$.<br>$[\vec{AB}, \vec{n}] = (2; -8; 14) = 2(1; -4; 7)$. Gọi $\vec{v} = (1; -4; 7)$.<br>$\vec{u}' = [\vec{n}, \vec{v}] = (18; -6; -6) = -3(-6; 2; 2)$.<br>Vì đề yêu cầu VTCP dạng $\vec{u} = (a; b; 2)$ nên ta chọn $\vec{u} = (-6; 2; 2) \Rightarrow a=-6, b=2$.<br>$S = -6 + 2 = -4$.<br><strong>Đáp án đúng: -4</strong>
+                    </div>
+                </div>
+
+                <!-- Câu 2 -->
+                <div class="mb-4 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p3_2">
+                    <p><strong>Câu 2.</strong> Sách Toán của một đơn vị xuất bản được in tại hai phân xưởng $A$ và $B$ và được vận chuyển về kho sau khi in xong. Xưởng $A$ có nhiệm vụ in $60\%$ tổng số lượng sách, xưởng $B$ sẽ in số lượng sách còn lại. Biết rằng số lượng sách Toán xưởng $A$ và $B$ in đạt yêu cầu về chất lượng và chuyển về kho lần lượt là $95\%$ và $90\%$. Nhân viên kiểm kho chọn ra ngẫu nhiên một cuốn sách Toán để kiểm tra thì thấy cuốn sách này không đạt yêu cầu về chất lượng. Xác suất để cuốn sách Toán đó được in ở xưởng $A$ là bao nhiêu phần trăm? (Làm tròn kết quả đến hàng phần chục).</p>
+                    <div class="mt-2 flex items-center justify-end">
+                        <span class="mr-2 font-bold">KQ:</span>
+                        <input type="text" id="p3_q2" class="border border-black w-24 p-1 text-center font-bold outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div class="solution-box" id="sol_p3_2">
+                        <strong>Lời giải chi tiết:</strong> Tỉ lệ sách xưởng A in: $P(A) = 0,6$; xưởng B in: $P(B) = 0,4$.<br>Gọi F là biến cố sách không đạt yêu cầu. $P(F|A) = 1 - 0,95 = 0,05$; $P(F|B) = 1 - 0,90 = 0,10$.<br>Xác suất chọn trúng sách không đạt: $P(F) = 0,6 \times 0,05 + 0,4 \times 0,10 = 0,03 + 0,04 = 0,07$.<br>Theo định lý Bayes, xác suất sách đó in ở xưởng A là: $P(A|F) = \frac{P(F|A)P(A)}{P(F)} = \frac{0,03}{0,07} = \frac{3}{7}$.<br>Đổi ra phần trăm: $\frac{3}{7} \times 100\% \approx 42,857\%$. Làm tròn phần chục là 42,9.<br><strong>Đáp án đúng: 42.9</strong> (hoặc 42,9)
+                    </div>
+                </div>
+
+                <!-- Câu 3 -->
+                <div class="mb-4 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p3_3">
+                    <p><strong>Câu 3.</strong> Hệ thống định vị toàn cầu GPS (Global Positioning System) là một hệ thống cho phép xác định vị trí của một vật thể trong không gian. Trong cùng một thời điểm, vị trí của một điểm $M$ trong không gian sẽ được xác định bởi bốn vệ tinh cho trước nhờ các bộ thu phát tín hiệu đặt trên các vệ tinh. Giả sử trong không gian với hệ tọa độ $Oxyz$, tỉ lệ độ dài trên các trục là 10 km tính cho một đơn vị tỉ lệ trên mỗi trục có 4 vệ tinh lần lượt đặt tại các điểm $A(-1;2;-1), B(1;4;0), C(3;0;9)$ và $D(7;10;-1)$. Ở một thời điểm cả bốn vệ tinh bắn tín hiệu về điểm $M$ và đo được độ dài $MA = 6, MB = 3, MC = 10, MD = 6$. Ngay sau đó 10 giây, cả bốn vệ tinh lại bắn tin hiệu về vật $M$ và đo được $MA = 3, MB = 4, MC = \sqrt{85}, MD = \sqrt{137}$. Nếu coi như vật $M$ chuyển động thẳng đều thì tốc độ của vật bằng bao nhiêu (đơn vị: m/s và kết quả làm tròn đến hàng đơn vị)? (Bỏ qua khoảng thời gian phát và thu tín hiệu).</p>
+                    <div class="mt-2 flex items-center justify-end">
+                        <span class="mr-2 font-bold">KQ:</span>
+                        <input type="text" id="p3_q3" class="border border-black w-24 p-1 text-center font-bold outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div class="solution-box" id="sol_p3_3">
+                        <strong>Lời giải chi tiết:</strong> Giải 2 hệ phương trình tọa độ mặt cầu để tìm vị trí.<br>Vị trí $M_1$ lúc đầu giải ra là $(3; 6; 1)$.<br>Vị trí $M_2$ sau 10s giải ra là $(1; 0; 0)$.<br>Khoảng cách trong hệ tọa độ: $d(M_1, M_2) = \sqrt{(1-3)^2 + (0-6)^2 + (0-1)^2} = \sqrt{4+36+1} = \sqrt{41}$.<br>Mỗi đơn vị là 10km, suy ra quãng đường thực tế $S = 10\sqrt{41} \text{ km} = 10000\sqrt{41} \text{ m}$.<br>Vận tốc $v = \frac{S}{10\text{ s}} = 1000\sqrt{41} \approx 6403 \text{ m/s}$.<br><strong>Đáp án đúng: 6403</strong>
+                    </div>
+                </div>
+
+                <!-- Câu 4 -->
+                <div class="mb-4 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p3_4">
+                    <p><strong>Câu 4.</strong> Khi gắn hệ trục toạ độ $Oxyz$ (đơn vị trên mỗi trục toạ độ là decimét) vào một ngôi nhà 1 tầng, người ta thấy rằng mặt trên và mặt dưới của mái nhà thuộc các mặt phẳng vuông góc với trục $Oz$. Biết rằng các vị trí $A(3; 4; 33)$, $D(9; 8; 35)$ lần lượt thuộc mặt dưới, mặt trên của mái nhà. Độ dày của mái nhà được tính bằng khoảng cách giữa mặt trên và mặt dưới của mái nhà đó. Hãy cho biết độ dày của mái nhà đó là bao nhiêu decimét?</p>
+                    <div class="mt-2 flex items-center justify-end">
+                        <span class="mr-2 font-bold">KQ:</span>
+                        <input type="text" id="p3_q4" class="border border-black w-24 p-1 text-center font-bold outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div class="solution-box" id="sol_p3_4">
+                        <strong>Lời giải chi tiết:</strong> Các mặt phẳng vuông góc với trục $Oz$ có phương trình dạng $z = c$.<br>Mặt dưới đi qua $A(3; 4; 33)$ nên có phương trình là $z = 33$.<br>Mặt trên đi qua $D(9; 8; 35)$ nên có phương trình là $z = 35$.<br>Độ dày của mái nhà là khoảng cách giữa 2 mặt phẳng này: $d = |35 - 33| = 2$ (dm).<br><strong>Đáp án đúng: 2</strong>
+                    </div>
+                </div>
+
+                <!-- Câu 5 -->
+                <div class="mb-4 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p3_5">
+                    <div class="flex flex-col sm:flex-row gap-4 items-center">
+                        <div class="flex-1">
+                            <p><strong>Câu 5.</strong> Khuôn viên nhà bạn Thuỳ Dương có dạng nửa hình tròn, trên đó người thiết kế phần để trồng hoa có dạng của một cánh hoa hình parabol có đỉnh trùng với tâm và có trục đối xứng vuông góc với đường kính của nửa hình tròn, hai đầu mút của cánh hoa nằm trên nửa đường tròn và cách nhau một khoảng bằng 4 m. Phần còn lại của khuôn viên dành để trồng cỏ Nhung Nhật. Biết các kích thước cho như hình vẽ, chi phí trồng hoa và cỏ Nhung Nhật tương ứng là 250000 đồng/m$^2$ và 150000 đồng/m$^2$. Hỏi chi phí để trồng hoa và trồng cỏ Nhung Nhật trong khuôn viên đó hết bao nhiêu triệu đồng (làm tròn kết quả đến hàng phần chục)?</p>
+                        </div>
+                        <div class="w-full sm:w-1/2 flex justify-center">
+                            <img src="5III.png" alt="Hình minh họa khuôn viên" class="max-h-48 object-contain">
+                        </div>
+                    </div>
+                    <div class="mt-2 flex items-center justify-end">
+                        <span class="mr-2 font-bold">KQ:</span>
+                        <input type="text" id="p3_q5" class="border border-black w-24 p-1 text-center font-bold outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div class="solution-box" id="sol_p3_5">
+                        <strong>Lời giải chi tiết:</strong> Gắn hệ trục tọa độ gốc O tại tâm đường tròn. Parabol $y=ax^2$. Do hai mút cách nhau 4m và cao 4m (theo hình vẽ, khoảng cách từ mút xuống đường kính là 4m), ta có điểm $(2;4)$ thuộc parabol $\Rightarrow y=x^2$. Bán kính hình tròn $R = \sqrt{2^2+4^2} = \sqrt{20}$.<br>Phần trồng hoa (phần xám trong hình) là giới hạn bởi $y=x^2$ và đoạn thẳng $y=4$.<br>Diện tích phần trồng hoa: $S_{hoa} = \int_{-2}^{2} (4 - x^2)\text{d}x = \frac{32}{3} \approx 10,67\text{ m}^2$.<br>Diện tích nửa đường tròn: $S_{total} = \frac{1}{2}\pi R^2 = 10\pi$.<br>Diện tích trồng cỏ: $S_{co} = 10\pi - \frac{32}{3}$.<br>Tổng chi phí (triệu đồng): $\frac{32}{3} \times 0,25 + (10\pi - \frac{32}{3}) \times 0,15 = \frac{3,2}{3} + 1,5\pi \approx 5,779$.<br>Làm tròn phần chục là 5,8.<br><strong>Đáp án đúng: 5.8</strong> (hoặc 5,8)
+                    </div>
+                </div>
+
+                <!-- Câu 6 -->
+                <div class="mb-4 p-4 rounded hover:bg-gray-50 border border-transparent" id="block_p3_6">
+                    <div class="flex flex-col sm:flex-row gap-4 items-center">
+                        <div class="flex-1">
+                            <p><strong>Câu 6.</strong> Một công ty logistics đang thử nghiệm hệ thống giao hàng tự động bằng máy bay không người lái (drone). Trong không gian $Oxyz$, mỗi đơn vị trên các trục tương ứng với 1 mét trên thực tế. Mặt ngoài của một tòa nhà cao tầng được xem là một phần của mặt phẳng $(P)$ thẳng đứng, đi qua hai điểm $C(10;50;0)$ và $D(30;10;0)$. Vị trí giao hàng là điểm $B$ nằm trên mặt phẳng $(P)$. Drone bắt đầu bay từ kho hàng tại gốc tọa độ $O(0;0;0)$. Ban đầu, nó bay theo một đường thẳng đến vị trí $A(30;40;120)$. Từ vị trí $A$, drone thay đổi hướng bay, di chuyển theo phương vuông góc với mặt phẳng $(P)$ đến vị trí giao hàng $B$. Tính khoảng cách từ $O$ đến $B$ (kết quả làm tròn đến hàng phần chục của mét).</p>
+                        </div>
+                        <div class="w-full sm:w-1/3 flex justify-center">
+                            <img src="6III.png" alt="Hình minh họa drone giao hàng" class="max-h-48 object-contain">
+                        </div>
+                    </div>
+                    <div class="mt-2 flex items-center justify-end">
+                        <span class="mr-2 font-bold">KQ:</span>
+                        <input type="text" id="p3_q6" class="border border-black w-24 p-1 text-center font-bold outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div class="solution-box" id="sol_p3_6">
+                        <strong>Lời giải chi tiết:</strong> Mặt phẳng $(P)$ thẳng đứng (vuông góc $Oxy$), chứa $C(10;50;0), D(30;10;0)$.<br>Vectơ $\vec{CD} = (20; -40; 0) = 20(1; -2; 0)$. $(P)$ chứa trục $Oz$ tức véc-tơ $(0;0;1)$.<br>VTPT của $(P)$ là $\vec{n} = [\vec{CD}, \vec{k}] \sim (2; 1; 0)$.<br>Phương trình $(P)$: $2(x-10) + 1(y-50) = 0 \Leftrightarrow 2x + y - 70 = 0$.<br>Điểm B là hình chiếu của $A(30; 40; 120)$ lên $(P)$.<br>Pt qua A vuông $(P)$: $x = 30+2t, y=40+t, z=120$.<br>Thay vào $(P)$: $2(30+2t) + (40+t) - 70 = 0 \Rightarrow 5t + 30 = 0 \Rightarrow t = -6$.<br>Tọa độ B: $x = 30+2(-6)=18, y=40-6=34, z=120 \Rightarrow B(18; 34; 120)$.<br>Khoảng cách $OB = \sqrt{18^2 + 34^2 + 120^2} = \sqrt{15880} \approx 126,0158$. Làm tròn là 126,0.<br><strong>Đáp án đúng: 126.0</strong> (hoặc 126)
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- NÚT KẾT THÚC & KẾT QUẢ -->
+            <div class="text-center mt-10">
+                <button id="btn-submit" onclick="submitExam()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg shadow-lg text-lg transition duration-200">KẾT THÚC VÀ CHẤM ĐIỂM</button>
+            </div>
+            
+            <div id="result-container" class="hidden mt-8 text-center p-6 bg-green-100 rounded-lg shadow-inner border border-green-300">
+                <h3 class="text-2xl font-bold text-green-800">KẾT QUẢ CỦA BẠN</h3>
+                <p class="text-xl mt-2">Tổng điểm: <span id="final-score" class="font-bold text-3xl text-red-600">0</span> / 10</p>
+                <p class="text-gray-600 mt-2">Kéo lên trên để xem đáp án đúng và lời giải chi tiết cho từng câu.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const correctAnswers = {
+            part1: { 1: 'A', 2: 'D', 3: 'D', 4: 'D', 5: 'D', 6: 'A', 7: 'A', 8: 'C', 9: 'D', 10: 'C', 11: 'A', 12: 'C' },
+            part2: {
+                1: { a: 'S', b: 'Đ', c: 'Đ', d: 'S' },
+                2: { a: 'S', b: 'S', c: 'Đ', d: 'Đ' },
+                3: { a: 'Đ', b: 'S', c: 'S', d: 'Đ' },
+                4: { a: 'S', b: 'Đ', c: 'Đ', d: 'S' }
+            },
+            part3: { 1: '-4', 2: '42.9', 3: '6403', 4: '2', 5: '5.8', 6: '126.0' },
+            part3_alt: { 2: '42,9', 5: '5,8', 6: '126', '6_2': '126,0' }
+        };
+
+        function submitExam() {
+            let totalScore = 0;
+
+            // Chấm Phần I (12 câu x 0.25đ)
+            for(let i=1; i<=12; i++) {
+                const block = document.getElementById(`block_p1_${i}`);
+                const selected = document.querySelector(`input[name="p1_q${i}"]:checked`);
+                if(selected && selected.value === correctAnswers.part1[i]) {
+                    totalScore += 0.25;
+                    block.classList.add('bg-green-50');
+                } else {
+                    block.classList.add('bg-red-50');
+                }
+            }
+
+            // Chấm Phần II (4 câu x 1đ)
+            for(let i=1; i<=4; i++) {
+                const block = document.getElementById(`block_p2_${i}`);
+                let correctCount = 0;
+                ['a', 'b', 'c', 'd'].forEach(sub => {
+                    const selected = document.querySelector(`input[name="p2_q${i}_${sub}"]:checked`);
+                    if(selected && selected.value === correctAnswers.part2[i][sub]) {
+                        correctCount++;
+                    }
+                });
+                
+                if (correctCount === 4) { totalScore += 1; block.classList.add('bg-green-50'); }
+                else if (correctCount === 3) { totalScore += 0.5; block.classList.add('bg-orange-50'); }
+                else if (correctCount === 2) { totalScore += 0.25; block.classList.add('bg-orange-50'); }
+                else if (correctCount === 1) { totalScore += 0.1; block.classList.add('bg-red-50'); }
+                else { block.classList.add('bg-red-50'); }
+            }
+
+            // Chấm Phần III (6 câu x 0.5đ)
+            for(let i=1; i<=6; i++) {
+                const block = document.getElementById(`block_p3_${i}`);
+                const input = document.getElementById(`p3_q${i}`);
+                let val = input ? input.value.trim().replace(',', '.') : '';
+                let isCorrect = false;
+                
+                if(val === correctAnswers.part3[i] || val === correctAnswers.part3_alt[i] || val === correctAnswers.part3_alt[i+'_2']) {
+                    isCorrect = true;
+                } else if (!isNaN(parseFloat(val)) && parseFloat(val) === parseFloat(correctAnswers.part3[i].replace(',', '.'))) {
+                    isCorrect = true;
+                }
+
+                if(isCorrect) {
+                    totalScore += 0.5;
+                    block.classList.add('bg-green-50');
+                } else {
+                    block.classList.add('bg-red-50');
+                }
+            }
+
+            // Cập nhật giao diện
+            document.getElementById('final-score').innerText = totalScore.toFixed(2).replace(/\.00$/, '');
+            document.getElementById('result-container').classList.remove('hidden');
+            document.getElementById('btn-submit').style.display = 'none';
+
+            // Khóa các input
+            const inputs = document.querySelectorAll('input');
+            inputs.forEach(inp => inp.disabled = true);
+
+            // Hiện tất cả lời giải
+            const solutionBoxes = document.querySelectorAll('.solution-box');
+            solutionBoxes.forEach(box => box.classList.add('show-solution'));
+
+            // Yêu cầu MathJax render lại
+            if(window.MathJax) {
+                MathJax.typesetPromise().then(() => {
+                    console.log('MathJax rendered solutions');
+                }).catch((err) => console.log('MathJax error: ', err.message));
+            }
+        }
+    </script>
+</body>
+</html>
